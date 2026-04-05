@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "962734420686",
+    "project_id": "gluten-eu",
+    "storage_bucket": "gluten-eu.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:962734420686:android:1f63b96b6cbd22ba86d69f",
+        "android_client_info": {
+          "package_name": "com.example.gluten_eu"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB7HqkQKZvAOmTJ9JVP3ZeiRrzdIdPzQXU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

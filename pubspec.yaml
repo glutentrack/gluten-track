@@ -1,0 +1,35 @@
+name: gluten_eu
+description: App Gluten & Eu
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  firebase_core: ^2.24.0
+  cloud_firestore: ^4.15.0
+  intl: ^0.18.1
+  google_fonts: ^6.1.0
+  cupertino_icons: ^1.0.2
+  firebase_auth: ^4.16.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_launcher_icons: ^0.13.1
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/icons/icon.png
+    - assets/icons/icon_foreground.png
+
+flutter_icons:
+  android: true
+  ios: true
+  image_path: "assets/icons/icon.png"
